@@ -1,4 +1,4 @@
-Le geste est éphémère et partout. Reconnu au patrimoine mondial de l'UNESCO, il est un patrimoine immatériel que les musées peinent à exposer.
+Depuis 2003, l'UNESCO considère les savoir-faire gestuels comme patrimoine culturel immatériel: ce patrimoine, les musées peinent à l'exposer.
 
 "Gestographie" est le nom du projet que nous menons au Living Lab de la Cité des Sciences et de l'Industrie. Nous sommes cinq designers interactifs et nous réfléchissons à des dispositifs muséaux qui valorisent notre culture gestuelle. Ces installations permettent aux visiteurs de réactiver les gestes par son interaction avec des dispositifs, ou bien de participer à une "gestothèque" universelle.
 
