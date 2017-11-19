@@ -1,1 +1,0 @@
-designer d'interactions / designers de gestes
